@@ -1,0 +1,33 @@
+{
+ "n": 4696,
+ "name": "Maker Memories Organizer",
+ "function": "maker memories organizer with cards, collections, records and shared responsibilities",
+ "palette": "#2a9d8f",
+ "layout": "bench",
+ "port": 46960,
+ "defaults": [
+  34.0,
+  8.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  25.5,
+  2.55,
+  28.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (maker memories)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"32\" width=\"72\" height=\"56\" rx=\"8\" fill=\"none\" stroke=\"#2a9d8f\" stroke-width=\"6\"/><circle cx=\"44\" cy=\"50\" r=\"7\" fill=\"#2a9d8f\"/><path d=\"M28 84 L52 62 L68 76 L80 66 L92 84\" fill=\"none\" stroke=\"#2a9d8f\" stroke-width=\"5\" stroke-linejoin=\"round\"/></svg>"
+}
